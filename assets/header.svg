@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="title desc">
+  <title id="title">현장의 물음에 데이터로 답하는 개발자, 도유정</title>
+  <desc id="desc">남색 바탕에 청록색 데이터 곡선과 소재·AI·데이터 분석에 대한 관심을 표현한 프로필 배너입니다. 곡선은 장식용입니다.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D2037"/><stop offset="1" stop-color="#173B4C"/></linearGradient>
+    <linearGradient id="line" x1="0" x2="1"><stop stop-color="#2FBFAE" stop-opacity="0.35"/><stop offset="1" stop-color="#78E5D0"/></linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#99C4D1" stroke-opacity="0.08" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1600" height="440" rx="22" fill="url(#bg)"/>
+  <rect x="1045" y="0" width="555" height="440" fill="url(#grid)"/>
+  <circle cx="1540" cy="380" r="250" fill="#4ED6C1" opacity="0.025"/>
+  <g font-family="Malgun Gothic, Noto Sans KR, sans-serif">
+    <rect x="62" y="57" width="5" height="18" rx="2.5" fill="#6AE0CA"/>
+    <text x="81" y="72" fill="#8BDDCB" font-size="17" font-weight="600" letter-spacing="3">MANUFACTURING · AI · DATA ANALYSIS</text>
+    <text x="60" y="159" fill="#F4F8FC" font-size="50" font-weight="700">현장의 물음에</text>
+    <text x="60" y="225" fill="#F4F8FC" font-size="50" font-weight="700">데이터로 답하는 개발자</text>
+    <line x1="62" y1="264" x2="108" y2="264" stroke="#66DCC5" stroke-width="3"/>
+    <text x="62" y="316" fill="#F4F8FC" font-size="30" font-weight="700">도유정</text>
+    <text x="174" y="315" fill="#A9BDC9" font-size="21" letter-spacing="1">DoYuJeong</text>
+    <text x="62" y="377" fill="#A9C3CD" font-size="17">관찰에서 분석으로, 분석에서 개선으로.</text>
+  </g>
+  <g transform="translate(1025 76)">
+    <rect x="0" y="0" width="512" height="288" rx="16" fill="#0B2332" fill-opacity="0.44" stroke="#5EADAD" stroke-opacity="0.2"/>
+    <g stroke="#75A8B8" stroke-width="1" opacity="0.17"><path d="M34 73H478M34 122H478M34 171H478M34 220H478"/><path d="M109 57V239M193 57V239M277 57V239M361 57V239M445 57V239"/></g>
+    <g font-family="Consolas, monospace" font-size="12" fill="#82A9B6" letter-spacing="2"><text x="29" y="32">FINDING PATTERNS</text><text x="29" y="267">OBSERVE</text><text x="192" y="267">ANALYZE</text><text x="365" y="267">IMPROVE</text></g>
+    <path d="M35 191L72 187L109 195L146 168L183 176L220 137L257 149L294 114L331 124L368 86L405 95L442 61L477 73" fill="none" stroke="#49798D" stroke-width="2" stroke-dasharray="5 8"/>
+    <path d="M35 203C83 203 100 186 137 182S190 159 225 153S269 133 303 121S347 108 382 92S430 82 477 66" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#77E5CF"><circle cx="137" cy="182" r="5"/><circle cx="225" cy="153" r="5"/><circle cx="303" cy="121" r="5"/><circle cx="382" cy="92" r="5"/><circle cx="477" cy="66" r="6"/></g>
+    <circle cx="303" cy="121" r="13" fill="none" stroke="#77E5CF" stroke-opacity="0.35"/>
+    <path d="M303 103V68" fill="none" stroke="#77E5CF" stroke-opacity="0.4" stroke-dasharray="3 4"/>
+    <rect x="251" y="43" width="104" height="25" rx="12" fill="#204E55"/>
+    <text x="303" y="60" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#99E8D9" letter-spacing="1">SMALL SIGNALS</text>
+  </g>
+  <rect x="0" y="433" width="1600" height="7" fill="#49C9B4"/>
+</svg>
