@@ -20,11 +20,30 @@
 
 **POSCO AI BigData 24기**를 수료했으며, 현재 **SSAFY 16기**에서 개발 역량을 쌓고 있습니다. 데이터를 분석하는 과정과 분석 결과를 활용할 수 있는 소프트웨어로 구현하는 과정 모두에 흥미를 느낍니다.
 
+POSCO 반도체 팀 프로젝트에서는 **데이터 전처리·파생변수 생성·공정 조건 분석**을 담당하며, 공정 데이터와 품질의 관계를 탐색했습니다.
+
 앞으로는 공정 데이터와 품질·불량 사이의 관계를 탐구하며, **현장의 문제를 이해하고 개선에 기여하는 개발자**로 성장하고자 합니다.
 
 <br />
 
-## 📊 Featured Project
+## 📊 Featured Projects
+
+### [Semiconductor Process Analysis](https://github.com/DoYuJeong/semiconductor-process-analysis)
+
+**공정 데이터에서 불량 요인을 탐색하고 수율 개선 방안을 제안한 반도체 팀 프로젝트**
+
+POSCO AI BigData 24기 B반 1조에서 공정 안정성·생산 부하·경로·운전 조건을 분석하고, 팀 단위로 불량 예측 모델과 모니터링 개선안을 검토했습니다.
+
+| 구분 | 내용 |
+| :--- | :--- |
+| **나의 역할** | **데이터 전처리 · 파생변수 생성 · 공정 조건 분석** |
+| 주요 작업 | 공정 데이터 통합, 경로·조건 변수 생성, 양품·불량의 운전 조건 비교 |
+| 프로젝트 자료 | 팀 분석 노트북 14개 · 발표자료 · 시연 영상 |
+| 사용 기술 | Python · Pandas · NumPy · SciPy · Seaborn · scikit-learn |
+
+**[프로젝트와 개인 기여 살펴보기 →](https://github.com/DoYuJeong/semiconductor-process-analysis)**
+
+<br />
 
 ### [Thermoelectric Property Dashboard](https://github.com/DoYuJeong/streamlit_2)
 
@@ -51,7 +70,8 @@ Starrydata의 열전 물성 데이터를 바탕으로 샘플별 특성을 그래
 | :--- | :--- |
 | Language | Python |
 | Data Processing | Pandas · NumPy |
-| Visualization | Matplotlib · Streamlit |
+| Statistics & Analysis | SciPy · scikit-learn |
+| Visualization | Matplotlib · Seaborn · Streamlit |
 | Development | Git · GitHub |
 
 <br />
