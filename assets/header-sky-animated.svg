@@ -11,7 +11,12 @@
       <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#3383B7" flood-opacity=".14"/>
     </filter>
     <clipPath id="waveEdge">
-      <g clip-path="url(#waveEdge)">
+      <path d="M0 0H1600V379C1320 447 1090 407 800 403C505 399 274 371 0 423Z">
+        <animate attributeName="d" dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.333333;0.666667;1" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1" values="M0 0H1600V379C1320 447 1090 407 800 403C505 399 274 371 0 423Z;M0 0H1600V414C1320 374 1090 354 800 392C505 430 274 428 0 388Z;M0 0H1600V394C1320 365 1090 433 800 418C505 399 274 366 0 410Z;M0 0H1600V379C1320 447 1090 407 800 403C505 399 274 371 0 423Z" />
+      </path>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#waveEdge)">
     <rect width="1600" height="440" fill="url(#sky)" />
     <path d="M0 361C271 417 516 424 792 389C1082 352 1324 346 1600 406V440H0Z" fill="#FFFFFF" opacity=".24">
       <animate attributeName="d" dur="11s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.333333;0.666667;1" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1" values="M0 361C271 417 516 424 792 389C1082 352 1324 346 1600 406V440H0Z;M0 405C271 367 516 355 792 390C1082 425 1324 430 1600 371V440H0Z;M0 379C271 345 516 390 792 413C1082 436 1324 383 1600 359V440H0Z;M0 361C271 417 516 424 792 389C1082 352 1324 346 1600 406V440H0Z" />
