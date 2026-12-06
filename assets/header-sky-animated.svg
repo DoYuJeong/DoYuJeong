@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="title desc">
+  <title id="title">Yujeong Do — Full-Stack Developer</title>
+  <desc id="desc">하늘색 배너 아래 물결이 부드럽게 반복해서 움직입니다. 흰색 이름과 직함은 고정되어 있습니다.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#74BEED"/>
+      <stop offset=".52" stop-color="#8BCBF1"/>
+      <stop offset="1" stop-color="#B1DEF6"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-40%" width="140%" height="180%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#3383B7" flood-opacity=".14"/>
+    </filter>
+    <clipPath id="waveEdge">
+      <g clip-path="url(#waveEdge)">
+    <rect width="1600" height="440" fill="url(#sky)" />
+    <path d="M0 361C271 417 516 424 792 389C1082 352 1324 346 1600 406V440H0Z" fill="#FFFFFF" opacity=".24">
+      <animate attributeName="d" dur="11s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.333333;0.666667;1" keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1" values="M0 361C271 417 516 424 792 389C1082 352 1324 346 1600 406V440H0Z;M0 405C271 367 516 355 792 390C1082 425 1324 430 1600 371V440H0Z;M0 379C271 345 516 390 792 413C1082 436 1324 383 1600 359V440H0Z;M0 361C271 417 516 424 792 389C1082 352 1324 346 1600 406V440H0Z" />
+    </path>
+  </g>
+  <g text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, Helvetica, sans-serif" filter="url(#softShadow)">
+    <text x="800" y="220" font-size="96" font-weight="700">Yujeong Do</text>
+    <text x="800" y="283" font-size="36" font-weight="600">Full-Stack Developer</text>
+  </g>
+</svg>
