@@ -2,6 +2,14 @@
   <img src="./assets/header-sky.svg" width="100%" alt="Yujeong Do · Full-Stack Developer" />
 </div>
 
+<p align="center">
+  <b>Manufacturing · AI · Data Analysis</b>
+</p>
+
+<p align="center">
+  <em>작은 차이를 관찰하고, 데이터 속에서 개선의 실마리를 찾습니다.</em>
+</p>
+
 <br />
 
 <div align="center">
