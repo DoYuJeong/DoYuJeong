@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header-sky.svg" width="100%" alt="Yujeong Do · Full-Stack Developer" />
+  <img src="./assets/header-sky-animated.svg" width="100%" alt="Yujeong Do · Full-Stack Developer" />
 </div>
 
 <p align="center">
