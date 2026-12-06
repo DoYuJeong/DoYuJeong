@@ -51,7 +51,25 @@
 
 <br />
 
-## Featured Projects
+## 🎓 Education & Experience
+
+### SSAFY 16기
+
+`수강 중` · 소프트웨어 개발 학습
+
+- 개발 역량을 쌓으며 Python 알고리즘 문제 풀이와 스터디를 진행하고 있습니다.
+- [Python 알고리즘 스터디 기록 →](https://github.com/DoYuJeong/SSAFYPYTHON)
+
+### POSCO AI BigData 24기
+
+`수료` · AI · 데이터 분석
+
+- 반도체 공정 데이터를 활용한 팀 프로젝트를 진행했습니다.
+- **데이터 전처리·파생변수 생성·공정 조건 분석**을 담당했습니다.
+
+<br />
+
+## 🚀 Projects
 
 ### [반도체 공정 데이터 분석](https://github.com/DoYuJeong/semiconductor-process-analysis)
 
@@ -71,11 +89,11 @@ Starrydata의 열전 물성 데이터를 바탕으로 **온도에 따른 소재 
 
 <br />
 
-## Education & Learning
+## 📜 Certifications
 
-| 교육 | 상태 |
-| :--- | :--- |
-| SSAFY 16기 | 수강 중 |
-| POSCO AI BigData 24기 | 수료 |
-
-[Python 알고리즘 스터디 기록 →](https://github.com/DoYuJeong/SSAFYPYTHON)
+| 자격증 | 발급기관 | 취득일 |
+| :--- | :--- | :--- |
+| SQLD | 한국데이터산업진흥원 | 2026.09.11 |
+| 정보처리기사 | 한국산업인력공단 | 2025.09.12 |
+| 빅데이터분석기사 | 한국데이터산업진흥원 | 2024.07.16 |
+| ADsP | 한국데이터산업진흥원 | 2023.09.15 |
